@@ -1,0 +1,1 @@
+Crea carpetas con los nombres de tus géneros y añade MP3. El reproductor consulta automáticamente el repositorio público iherrerase/gym-brothers, rama main. No hace falta catálogo. Solo música autorizada para publicación pública
