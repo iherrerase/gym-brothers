@@ -1,0 +1,1 @@
+No se incluyen vídeos reales ni generados. Añadir MP4 y registrar rutas en catalogo.json. Ejemplo: {"bike":"videos/bike.mp4"}. Claves disponibles: bike, squat, push, row, dead, press, knees, plank, curl, triceps, calf, rest
